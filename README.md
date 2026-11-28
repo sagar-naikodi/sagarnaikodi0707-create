@@ -1,24 +1,11 @@
 <div align="center">
-  <img src="https://vercel.app" width="100%" />
+
+# 👋 Hey there, I'm Sagar Naikodi!
+### `Data Analytics Enthusiast` • `CS Engineering Student` • `SQL & Python Developer`
+
+📧 **sagarnaikodi0707@gmail.com** &nbsp;|&nbsp; 💻 **github.com**
+
 </div>
-
-<p align="center">
-  <a href="https://git.io">
-    <img src="https://demolab.com!" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="mailto:sagarnaikodi0707@gmail.com">
-    <img src="https://shields.io" alt="Email" />
-  </a>
-  <a href="https://linkedin.com">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="GitHub" />
-  </a>
-</p>
 
 ---
 
